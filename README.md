@@ -46,5 +46,5 @@ Focused on **Embedded Systems & IoT** — building connected hardware, real-time
 Sakarya Üniversitesi Bilgisayar Mühendisliği öğrencisiyim. Ağırlıklı olarak **Gömülü Sistemler ve IoT (ESP8266, MQTT, gerçek zamanlı izleme/müdahale)** üzerine çalışıyor; bunun yanında C ile sistem programlama, C# (.NET) ve web teknolojileriyle uygulama geliştiriyorum.
 
 - **Odak Alanı:** ESP8266 tabanlı sensör/aktüatör sistemleri, MQTT haberleşmesi, Firebase veri kaydı ve kontrol panelleri.
-- **Öne Çıkan Çalışma:** [Akıllı Acil Durum Müdahale ve IoT Kontrol Sistemi](https://github.com/fatih-alperen-tasgin/IoT_Proje-) — 3 birimli algılama, otonom gaz vanası kapatma ve [canlı kontrol paneli](https://fatih-alperen-tasgin.github.io/IoT_Proje-/).
+- **Öne Çıkan Çalışma:** [Akıllı Acil Durum Müdahale ve IoT Kontrol Sistemi](https://fatih-alperen-tasgin.github.io/IoT_Proje/akilli_acil_durum_mudahale_ve_iot_kontrol_paneli.html) — 3 birimli algılama, otonom gaz vanası kapatma ve [canlı kontrol paneli]().
 - **İletişim:** Portfolyo sitem ([fatihtasgin.free.nf](https://fatihtasgin.free.nf)) veya yukarıdaki bağlantılar üzerinden ulaşabilirsiniz.
