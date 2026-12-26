@@ -3,7 +3,7 @@
 **Computer Engineering Student at Sakarya University**  
 Building end-to-end software across **Backend & Desktop (.NET)**, **Systems Programming (C/C++)**, **Web Development**, and **Embedded Systems & IoT**.
 
-[Portfolio](https://fatihtasgin.free.nf) · [Email](mailto:fatihalperen.tasgin758@gmail.com)
+[Portfolio](https://fatih-alperen-tasgin.github.io) · [Email](mailto:fatihalperen.tasgin758@gmail.com)
 
 ---
 
