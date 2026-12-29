@@ -38,4 +38,4 @@ Sakarya Üniversitesi Bilgisayar Mühendisliği öğrencisiyim. Yazılım geliş
 - **Gömülü Sistemler ve IoT:** ESP8266, MQTT ve Firebase tabanlı sensör izleme, otonom müdahale ve [canlı kontrol paneli](https://fatih-alperen-tasgin.github.io/IoT_Proje/akilli_acil_durum_mudahale_ve_iot_kontrol_paneli.html)
 - **Web Geliştirme:** HTML, CSS, Bootstrap, JavaScript ve PHP ile responsive ve sunucu doğrulamalı web uygulamaları
 
-Portfolyo sitem ([fatihtasgin.free.nf](https://fatihtasgin.free.nf)) veya [e-posta](mailto:fatihalperen.tasgin758@gmail.com) üzerinden iletişime geçebilirsiniz.
+Portfolyo sitem ([Fatih Alperen Taşğın](https://fatih-alperen-tasgin.github.io/)) veya [e-posta](mailto:fatihalperen.tasgin758@gmail.com) üzerinden iletişime geçebilirsiniz.
